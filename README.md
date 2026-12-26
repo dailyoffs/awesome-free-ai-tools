@@ -10,6 +10,7 @@ Maintained by [DailyOffs](https://www.dailyoffs.com/), which publishes simple te
 - **Claude** — strong for long documents and careful writing. Free use has message limits that reset over time.
 - **Google Gemini** — handy if you already use Google services. Some advanced models and features are paid.
 - **Microsoft Copilot** — useful for quick answers and Office-style tasks. Advanced features may need a Microsoft 365 plan.
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat assistant, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API with tools and reasoning supported, all models trained by Seb AI Inc.
 - **Perplexity** — search-style answers with sources. Free searches and advanced/pro searches are limited.
 
 ## Research and study
