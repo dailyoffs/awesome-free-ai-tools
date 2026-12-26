@@ -37,3 +37,16 @@ Maintained by [DailyOffs](https://www.dailyoffs.com/), which publishes simple te
 Start with one free tool per job: one chatbot, one research tool, one design tool and one video editor. Upgrade only when you repeatedly hit the same limit.
 
 More simple guides: https://www.dailyoffs.com/
+
+
+## Free AI Video Tools Checklist
+
+Before you rely on a free AI video tool, check these points on the official pricing and terms pages — free tiers change often:
+
+- [ ] **Free plan limits:** Is the account free, but generation limited? For example, Higgsfield AI may offer only small trial credits or promotional generations on a free account, so treat free access as a way to learn the dashboard and test prompts, not as a supply of finished videos.
+- [ ] **Credits:** How many credits does one clip cost, and does that change with the model, resolution or duration? Budget for retries: real cost = credits per generation × retries × final clips needed. Also check whether subscription credits expire at reset.
+- [ ] **Watermark:** Does free output carry a watermark, and can it be removed later? A watermark on a free clip may stay on that file even if you upgrade, so plan to regenerate any clip you want to publish cleanly.
+- [ ] **Commercial rights:** Can you use free output for ads, client work or monetised social content? If the terms are unclear, assume you need a paid plan for commercial use and check the current terms before publishing.
+- [ ] **Export and quality:** Check resolution, clip length, queue speed and whether the model you want is included or paid-only.
+
+Worked example with dated pricing, credit maths and the watermark/commercial-rights traps: [DailyOffs Higgsfield AI guide](https://www.dailyoffs.com/higgsfield-ai-guide/).
