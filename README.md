@@ -50,3 +50,17 @@ Before you rely on a free AI video tool, check these points on the official pric
 - [ ] **Export and quality:** Check resolution, clip length, queue speed and whether the model you want is included or paid-only.
 
 Worked example with dated pricing, credit maths and the watermark/commercial-rights traps: [DailyOffs Higgsfield AI guide](https://www.dailyoffs.com/higgsfield-ai-guide/).
+
+
+## Free AI tools for students: a safer study workflow
+
+A free chatbot is most useful for studying when it explains and tests you, rather than simply producing an answer to copy. A simple workflow:
+
+1. **Start from your own material.** Upload or paste the relevant lecture notes, textbook extract or assignment brief where the tool allows it, and remove names, student IDs and other personal details first.
+2. **Ask for an explanation, then a check.** For example: “Explain this in plain English, give one worked example, then ask me three questions and wait for my answers.”
+3. **Verify facts outside the chat.** Open the original source for dates, quotations, formulae and references. If a citation cannot be found in a library catalogue, journal or official page, do not use it.
+4. **Turn notes into revision prompts.** Ask for flashcards or a short quiz from your notes, answer from memory, and keep a list of the questions you missed for the next session.
+5. **Check your institution’s rules.** Some courses allow AI for planning or grammar checks but not for drafting assessed work. Keep your own drafts and notes so you can show how the final work developed.
+6. **Watch the free-plan limits.** Long documents, file uploads and the strongest models may be capped, so split large files into sections and save useful outputs in your own notes before a limit resets.
+
+Disclosure: this repository is maintained by [DailyOffs](https://www.dailyoffs.com/), my site for simple tech guides.
