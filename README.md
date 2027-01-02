@@ -64,3 +64,17 @@ A free chatbot is most useful for studying when it explains and tests you, rathe
 6. **Watch the free-plan limits.** Long documents, file uploads and the strongest models may be capped, so split large files into sections and save useful outputs in your own notes before a limit resets.
 
 Disclosure: this repository is maintained by [DailyOffs](https://www.dailyoffs.com/), my site for simple tech guides.
+
+
+## Using free AI tools for meeting notes without leaking private details
+
+Free AI tools can turn a long meeting into a tidy summary, but meeting notes often contain names, customer details and decisions that were never meant to be shared widely. A few minutes of care before you paste anything in makes the result safer and easier to trust.
+
+- [ ] **Get consent first.** Before recording or transcribing a call, tell everyone what you are doing and check that they agree. If anyone is unsure, take ordinary notes instead.
+- [ ] **Clean the copy you share.** Remove names, customer data, passwords, account numbers and anything commercially sensitive before pasting text into a free tool. Replace people with roles such as "project lead" where you can.
+- [ ] **Ask for a useful structure.** Request a short table with three columns — decision, owner and deadline — rather than a vague summary. That format makes missing actions obvious.
+- [ ] **Verify the details yourself.** Check every name, number and date in the output against your original notes. AI summaries can swap owners, round figures or invent a deadline that was only discussed.
+- [ ] **Keep the raw transcript.** Store the original recording and transcript in your own storage, not only inside the free tool, so you can check disputed points later.
+- [ ] **Delete uploads afterwards.** Where the tool allows it, delete the uploaded file and chat once you have saved the checked summary.
+
+Disclosure: this repository is maintained by [DailyOffs](https://www.dailyoffs.com/).
